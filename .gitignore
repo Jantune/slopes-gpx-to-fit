@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.fit
+*.gpx
+.DS_Store
+Thumbs.db
